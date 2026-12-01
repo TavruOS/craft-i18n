@@ -670,3 +670,135 @@
 	Zoom to	Zoomer sur
 	{label} value	Valeur de {label}
 	{name} options	Options de {name}
+
+# Tavru Presenter labels
+	About Tavru Presenter	À propos de Tavru Presenter
+	Action on click	Action au clic
+	Action on mouse over	Action au survol
+	Add Horizontal Guide	Ajouter un repère horizontal
+	Add Vertical Guide	Ajouter un repère vertical
+	After text	Après le texte
+	All slides	Toutes les diapositives
+	All slides on	Toutes les diapositives sur
+	Arrow at end	Flèche à la fin
+	Arrow at start	Flèche au début
+	Arrows at both ends	Flèches aux deux extrémités
+	Ask	Demander
+	At	À
+	Automatic (system language)	Automatique (langue du système)
+	Before text	Avant le texte
+	Before you share it, check the presentation for things people with disabilities might find hard to read.	Avant de la partager, vérifiez que la présentation ne contient rien que des personnes en situation de handicap auraient du mal à lire.
+	Bevel	Biseau
+	Black on	Noir sur
+	Body font	Police du corps de texte
+	By	De
+	Cameo	Incrustation caméra
+	Cap type	Type d'extrémité
+	Change\nChart Type	Modifier le type\nde graphique
+	Check for Issues	Rechercher les problèmes
+	Choose a slide in the audience window, or press G to return.	Choisissez une diapositive dans la fenêtre du public, ou appuyez sur G pour revenir.
+	Choose where to save	Choisir où enregistrer
+	Click the preview to zoom.	Cliquez sur l'aperçu pour zoomer.
+	Compound type	Type composé
+	Contour	Contour
+	Create PDF	Créer un PDF
+	Dash Dot	Tiret-point
+	Dashes	Tirets
+	Dismiss draft	Ignorer le brouillon
+	Distance from ground	Distance du sol
+	Download the file	Télécharger le fichier
+	Draft proposal	Rédiger une proposition
+	Email Address	Adresse e-mail
+	Emphasis	Accentuation
+	End of slide show	Fin du diaporama
+	Entrance	Entrée
+	File (Alt+F)	Fichier (Alt+F)
+	Flat	Plat
+	Follow desktop appearance	Suivre l'apparence du bureau
+	Generate proposal	Générer une proposition
+	Generating proposal…	Génération de la proposition…
+	Grab bag	Assortiment
+	Grid and Guides	Grille et repères
+	Half	Moitié
+	Heading font	Police des titres
+	Height (in):	Hauteur (po) :
+	Horizontal (in):	Horizontal (po) :
+	Hyperlink to:	Lien vers :
+	Inner	Intérieur
+	Inspect Presentation	Inspecter la présentation
+	Join type	Type de jointure
+	Keep mouse cursor visible	Garder le pointeur de la souris visible
+	Layouts	Dispositions
+	Link…	Lien…
+	Local text, layout and image assistance	Aide locale pour le texte, la mise en page et les images
+	Long Dash	Tiret long
+	Long Dash Dot	Tiret long-point
+	Look up	Rechercher
+	Loop Until Next Sound	Répéter jusqu'au son suivant
+	Manage Presentation	Gérer la présentation
+	Mark all text in the presentation as:	Marquer tout le texte de la présentation comme :
+	Mark selected text as:	Marquer le texte sélectionné comme :
+	Material	Matériau
+	Miter	Angle droit
+	More Picture Styles	Autres styles d'image
+	Narrow	Étroit
+	Next ▶	Suivant ▶
+	No Fill	Aucun remplissage
+	No Outline	Aucun contour
+	No Reflection	Aucune réflexion
+	No Shadow	Aucune ombre
+	No Soft Edges	Aucun bord adouci
+	No Transform	Aucune transformation
+	No line	Aucune ligne
+	No slides.	Aucune diapositive.
+	Offset X	Décalage X
+	Offset Y	Décalage Y
+	Outer	Extérieur
+	Oval ends	Extrémités ovales
+	Pen Color	Couleur du stylet
+	Pen Style	Style du stylet
+	Pen Weight	Épaisseur du stylet
+	Presentation assistant	Assistant de présentation
+	Presentations and slide shows, based on DeckCraft.	Présentations et diaporamas, basé sur DeckCraft.
+	Prompt	Invite
+	Quick\nStyles	Styles\nrapides
+	Rotation (°):	Rotation (°) :
+	Round	Arrondi
+	Round Dot	Point rond
+	Scale X	Échelle X
+	Scale Y	Échelle Y
+	Scale height (%):	Échelle de hauteur (%) :
+	Scale width (%):	Échelle de largeur (%) :
+	Selected text	Texte sélectionné
+	Send\nBackward	Reculer\nd'un plan
+	Show Slide	Afficher la diapositive
+	Slide changed: generate a new proposal.	La diapositive a changé : générez une nouvelle proposition.
+	Slide text	Texte de la diapositive
+	Slide title	Titre de la diapositive
+	Solid	Plein
+	Solid line	Trait plein
+	Sound:	Son :
+	Spacing after	Espacement après
+	Spacing before	Espacement avant
+	Square Dot	Point carré
+	Standard (4:3)	Standard (4:3)
+	Start:	Début :
+	Stealth end	Extrémité en pointe
+	Task	Tâche
+	The presentation has no sections. Add one with Home › Section.	La présentation ne contient aucune section. Ajoutez-en une avec Accueil › Section.
+	The version, the people and models who built it, and where to find us.	La version, les personnes et les modèles qui l'ont créée, et où nous trouver.
+	Thick Thin	Épais-fin
+	Thin Thick	Fin-épais
+	This Document	Ce document
+	Tight	Serré
+	Triple	Triple
+	Vertical (in):	Vertical (po) :
+	Web Page or File	Page web ou fichier
+	What would you like to create or improve?	Que voulez-vous créer ou améliorer ?
+	White on	Blanc sur
+	Whole presentation	Toute la présentation
+	Wide	Large
+	Width (in):	Largeur (po) :
+	X Rotation	Rotation X
+	Y Rotation	Rotation Y
+	Z Rotation	Rotation Z

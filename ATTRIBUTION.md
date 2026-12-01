@@ -378,3 +378,12 @@ TextureCraft's `ui-egui/src/i18n` tables.
 Also adds five info-icon tooltip and note strings of the same window (the mesh path, Select..., Normal map
 format and UV tile hints, and the note that choosing or reimporting a mesh recomputes all channels) to the same nine
 catalogs, with the same AI-assisted origin and no native-speaker review.
+
+## DeckCraft: Tavru Presenter interface labels
+
+Adds 131 labels that Tavru Presenter draws but `deckcraft.tsv` had no row for (Preferences, the
+presenter view, Format Shape lines and 3-D, the presentation assistant, Info and the hyperlink
+and language dialogs) to `locales/{de,es,fr}/deckcraft.tsv`: 75 rows in de, 127 in es and 130
+in fr, each locale getting only the labels it lacked. They are new and AI-assisted (Claude),
+written from the plain meaning of the English and the wording these catalogs already use for
+Guides, Fill, Shadow, Soft Edges, Home and Section; no native speaker reviewed them.

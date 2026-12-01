@@ -1095,3 +1095,80 @@
 @plural	{n} Column|{n} Columns	{n} Spalte|{n} Spalten
 @plural	{n} Slide|{n} Slides	{n} Folie|{n} Folien
 @plural	{n} contributor|{n} contributors	{n} mitwirkende Person|{n} Mitwirkende
+
+# Tavru Presenter labels
+	About Tavru Presenter	Über Tavru Presenter
+	All slides on	Alle Folien auf
+	Ask	Fragen
+	Automatic (system language)	Automatisch (Systemsprache)
+	Before you share it, check the presentation for things people with disabilities might find hard to read.	Prüfen Sie die Präsentation vor dem Teilen auf Inhalte, die Menschen mit Behinderungen schwer lesen können.
+	Black on	Schwarz auf
+	Body font	Textschriftart
+	Browse	Durchsuchen
+	Cameo	Kamerabild
+	Cap type	Abschlusstyp
+	Check for Issues	Auf Probleme überprüfen
+	Choose a slide in the audience window, or press G to return.	Wählen Sie im Publikumsfenster eine Folie aus, oder drücken Sie G, um zurückzukehren.
+	Compound type	Verbundtyp
+	Contour	Kontur
+	Create PDF	PDF erstellen
+	Dismiss draft	Entwurf verwerfen
+	Distance from ground	Abstand zum Boden
+	Draft proposal	Vorschlag entwerfen
+	Emphasis	Hervorhebung
+	Entrance	Eingang
+	File (Alt+F)	Datei (Alt+F)
+	Flat	Flach
+	Follow desktop appearance	Darstellung des Desktops übernehmen
+	Generate proposal	Vorschlag erzeugen
+	Generating proposal…	Vorschlag wird erzeugt…
+	Grab bag	Wundertüte
+	Heading font	Überschriftenschriftart
+	Height (in):	Höhe (Zoll):
+	Horizontal (in):	Horizontal (Zoll):
+	Inspect Presentation	Präsentation prüfen
+	Join type	Verbindungstyp
+	Keep mouse cursor visible	Mauszeiger sichtbar lassen
+	Layouts	Layouts
+	Link…	Link…
+	Local text, layout and image assistance	Lokale Hilfe für Text, Layout und Bilder
+	Look up	Nachschlagen
+	Loop Until Next Sound	Wiederholen bis zum nächsten Sound
+	Manage Presentation	Präsentation verwalten
+	Material	Material
+	Miter	Gehrung
+	More Picture Styles	Weitere Bildformatvorlagen
+	Next ▶	Weiter ▶
+	No Fill	Keine Füllung
+	No Outline	Keine Kontur
+	No Transform	Keine Transformation
+	No slides.	Keine Folien.
+	Offset X	Versatz X
+	Offset Y	Versatz Y
+	Presentation assistant	Präsentationsassistent
+	Presentations and slide shows, based on DeckCraft.	Präsentationen und Bildschirmpräsentationen, basierend auf DeckCraft.
+	Prompt	Eingabe
+	Rotation (°):	Drehung (°):
+	Round	Rund
+	Scale X	Skalierung X
+	Scale Y	Skalierung Y
+	Scale height (%):	Höhe skalieren (%):
+	Scale width (%):	Breite skalieren (%):
+	Show Slide	Folie anzeigen
+	Slide changed: generate a new proposal.	Folie geändert: Erzeugen Sie einen neuen Vorschlag.
+	Sound:	Sound:
+	Standard (4:3)	Standard (4:3)
+	Start:	Start:
+	Task	Aufgabe
+	The presentation has no sections. Add one with Home › Section.	Die Präsentation hat keine Abschnitte. Fügen Sie einen über Start › Abschnitt hinzu.
+	The version, the people and models who built it, and where to find us.	Die Version, die Menschen und Modelle, die sie entwickelt haben, und wo Sie uns finden.
+	Thick Thin	Dick-dünn
+	Thin Thick	Dünn-dick
+	Triple	Dreifach
+	Vertical (in):	Vertikal (Zoll):
+	What would you like to create or improve?	Was möchten Sie erstellen oder verbessern?
+	White on	Weiß auf
+	Width (in):	Breite (Zoll):
+	X Rotation	X-Drehung
+	Y Rotation	Y-Drehung
+	Z Rotation	Z-Drehung

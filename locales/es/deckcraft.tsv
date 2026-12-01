@@ -672,3 +672,132 @@
 	Zoom to	Zoom a
 	{label} value	Valor {label}
 	{name} options	Opciones de {name}
+
+# Tavru Presenter labels
+	About Tavru Presenter	Acerca de Tavru Presenter
+	Action on click	Acción al hacer clic
+	Action on mouse over	Acción al pasar el ratón
+	Add Horizontal Guide	Agregar guía horizontal
+	Add Vertical Guide	Agregar guía vertical
+	After text	Después del texto
+	All slides	Todas las diapositivas
+	All slides on	Todas las diapositivas en
+	Arrow at end	Flecha al final
+	Arrow at start	Flecha al inicio
+	Arrows at both ends	Flechas en ambos extremos
+	Ask	Preguntar
+	At	En
+	Automatic (system language)	Automático (idioma del sistema)
+	Before text	Antes del texto
+	Before you share it, check the presentation for things people with disabilities might find hard to read.	Antes de compartirla, revise la presentación en busca de contenido que a las personas con discapacidad les pueda costar leer.
+	Bevel	Bisel
+	Black on	Negro en
+	Body font	Fuente del cuerpo
+	By	Por
+	Cameo	Cameo
+	Cap type	Tipo de remate
+	Check for Issues	Comprobar si hay problemas
+	Choose a slide in the audience window, or press G to return.	Elija una diapositiva en la ventana del público o pulse G para volver.
+	Choose where to save	Elegir dónde guardar
+	Click the preview to zoom.	Haga clic en la vista previa para ampliar.
+	Compound type	Tipo compuesto
+	Contour	Contorno
+	Create PDF	Crear PDF
+	Dash Dot	Guion punto
+	Dashes	Guiones
+	Dismiss draft	Descartar borrador
+	Distance from ground	Distancia desde el suelo
+	Download the file	Descargar el archivo
+	Draft proposal	Redactar propuesta
+	Email Address	Dirección de correo electrónico
+	Emphasis	Énfasis
+	End of slide show	Fin de la presentación
+	Entrance	Entrada
+	File (Alt+F)	Archivo (Alt+F)
+	Flat	Plano
+	Follow desktop appearance	Seguir la apariencia del escritorio
+	Generate proposal	Generar propuesta
+	Generating proposal…	Generando propuesta…
+	Grab bag	Variado
+	Grid and Guides	Cuadrícula y guías
+	Half	Mitad
+	Heading font	Fuente de los títulos
+	Height (in):	Alto (pulg.):
+	Horizontal (in):	Horizontal (pulg.):
+	Hyperlink to:	Vínculo a:
+	Inner	Interior
+	Inspect Presentation	Inspeccionar presentación
+	Join type	Tipo de unión
+	Keep mouse cursor visible	Mantener visible el puntero del ratón
+	Layouts	Diseños
+	Link…	Vínculo…
+	Local text, layout and image assistance	Asistencia local para texto, diseño e imágenes
+	Long Dash	Guion largo
+	Long Dash Dot	Guion largo punto
+	Look up	Buscar
+	Loop Until Next Sound	Repetir hasta el siguiente sonido
+	Manage Presentation	Administrar presentación
+	Mark all text in the presentation as:	Marcar todo el texto de la presentación como:
+	Mark selected text as:	Marcar el texto seleccionado como:
+	Material	Material
+	Miter	Inglete
+	More Picture Styles	Más estilos de imagen
+	Narrow	Estrecho
+	Next ▶	Siguiente ▶
+	No Fill	Sin relleno
+	No Outline	Sin contorno
+	No Reflection	Sin reflejo
+	No Shadow	Sin sombra
+	No Soft Edges	Sin bordes suaves
+	No Transform	Sin transformación
+	No line	Sin línea
+	No slides.	No hay diapositivas.
+	Offset X	Desplazamiento X
+	Offset Y	Desplazamiento Y
+	Outer	Exterior
+	Oval ends	Extremos ovalados
+	Pen Color	Color de la pluma
+	Pen Style	Estilo de la pluma
+	Pen Weight	Grosor de la pluma
+	Presentation assistant	Asistente de presentaciones
+	Presentations and slide shows, based on DeckCraft.	Presentaciones y diapositivas, basado en DeckCraft.
+	Prompt	Indicación
+	Rotation (°):	Giro (°):
+	Round	Redondo
+	Round Dot	Punto redondo
+	Scale X	Escala X
+	Scale Y	Escala Y
+	Scale height (%):	Escalar alto (%):
+	Scale width (%):	Escalar ancho (%):
+	Selected text	Texto seleccionado
+	Show Slide	Mostrar diapositiva
+	Slide changed: generate a new proposal.	La diapositiva cambió: genere una nueva propuesta.
+	Slide text	Texto de la diapositiva
+	Slide title	Título de la diapositiva
+	Solid	Sólido
+	Solid line	Línea sólida
+	Sound:	Sonido:
+	Spacing after	Espaciado posterior
+	Spacing before	Espaciado anterior
+	Square Dot	Punto cuadrado
+	Standard (4:3)	Estándar (4:3)
+	Start:	Inicio:
+	Stealth end	Extremo de flecha afilada
+	Task	Tarea
+	The presentation has no sections. Add one with Home › Section.	La presentación no tiene secciones. Agregue una con Inicio › Sección.
+	The version, the people and models who built it, and where to find us.	La versión, las personas y los modelos que la crearon, y dónde encontrarnos.
+	Thick Thin	Grueso fino
+	Thin Thick	Fino grueso
+	This Document	Este documento
+	Tight	Estrecho
+	Triple	Triple
+	Vertical (in):	Vertical (pulg.):
+	Web Page or File	Página web o archivo
+	What would you like to create or improve?	¿Qué desea crear o mejorar?
+	White on	Blanco en
+	Whole presentation	Toda la presentación
+	Wide	Ancho
+	Width (in):	Ancho (pulg.):
+	X Rotation	Giro X
+	Y Rotation	Giro Y
+	Z Rotation	Giro Z
